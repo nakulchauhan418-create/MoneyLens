@@ -1,0 +1,54 @@
+{
+  "incomes": [
+    {
+      "_id": "demo_inc_1",
+      "userId": "prince@demo.com",
+      "title": "Monthly Salary",
+      "amount": 50000,
+      "category": "salary",
+      "description": "Primary monthly salary",
+      "date": "2026-12-01T12:00:00.000Z",
+      "currency": "₹",
+      "type": "income",
+      "createdAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "expenses": [
+    {
+      "_id": "demo_exp_1",
+      "userId": "prince@demo.com",
+      "title": "Apartment Rent",
+      "amount": 12000,
+      "category": "rent",
+      "description": "Monthly house rent",
+      "date": "2026-12-03T12:00:00.000Z",
+      "currency": "₹",
+      "type": "expense",
+      "createdAt": "2026-12-03T12:00:00.000Z"
+    },
+    {
+      "_id": "demo_exp_2",
+      "userId": "prince@demo.com",
+      "title": "Groceries",
+      "amount": 3200,
+      "category": "groceries",
+      "description": "Weekly supermarket shopping",
+      "date": "2026-12-08T12:00:00.000Z",
+      "currency": "₹",
+      "type": "expense",
+      "createdAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
+      "_id": "demo_exp_3",
+      "userId": "prince@demo.com",
+      "title": "Fuel Refill",
+      "amount": 2500,
+      "category": "fuel",
+      "description": "Petrol refill",
+      "date": "2026-12-12T12:00:00.000Z",
+      "currency": "₹",
+      "type": "expense",
+      "createdAt": "2026-12-12T12:00:00.000Z"
+    }
+  ]
+}
